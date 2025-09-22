@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Eye, EyeOff, User, Mail, Lock } from "lucide-react";
+import { signup } from "../services/api";
 
 export default function Signup() {
   const [form, setForm] = useState({ name: "", email: "", password: "" });

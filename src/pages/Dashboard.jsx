@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { getHostels, bookSeat, getMyBookings } from "../services/api";
 
 export default function Dashboard() {
   const [messages, setMessages] = useState([]);

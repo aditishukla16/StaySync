@@ -41,9 +41,11 @@ export default function ApplicationForm() {
               className="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none transition shadow-sm"
             >
               <option value="">-- Select --</option>
-              <option value="Hostel A">Hostel A</option>
-              <option value="Hostel B">Hostel B</option>
-              <option value="Hostel C">Hostel C</option>
+              <option value="Hostel A">KP Hostel</option>
+              <option value="Hostel B">DDU Hostel</option>
+              <option value="Hostel C">DBGH Hostel</option>
+              <option value="Hostel D">RLBH Hostel</option>
+              <option value="Hostel E">APJ Hostel</option>
             </select>
           </div>
 

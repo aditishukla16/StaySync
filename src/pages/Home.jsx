@@ -6,7 +6,7 @@ const Home = () => {
   return (
     <div className="flex flex-col items-center text-center w-full">
       {/* Hero Section */}
-      <section className="relative w-full bg-gradient-to-r from-purple-500 to-purple-800 text-white py-24 px-6 overflow-hidden">
+      <section className="relative w-full bg-gradient-to-r from-purple-200 to-purple-800 text-white py-24 px-6 overflow-hidden">
         {/* Decorative background blob */}
         <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_left,white,transparent_70%)]"></div>
 
